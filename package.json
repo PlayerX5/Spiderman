@@ -1,0 +1,21 @@
+{
+  "name": "spider-pal",
+  "version": "0.1.0",
+  "description": "Desktop Spider-Man companion (Phase 1)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "spider-man",
+    "desktop-pet",
+    "pixel-art"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "canvas": "^3.1.0",
+    "electron": "^43.3.0",
+    "pngjs": "^7.0.0"
+  }
+}

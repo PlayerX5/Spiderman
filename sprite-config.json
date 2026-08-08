@@ -1,0 +1,18 @@
+{
+  "comment": "Each entry describes one raw sprite sheet file: which state it represents, how its 4 frames are arranged, and the order to read them in. layout values: '2x2' (2 cols x 2 rows, order = top-left, top-right, bottom-left, bottom-right), 'vstack4' (1 col x 4 rows, order = top to bottom), 'hstack4' (4 cols x 1 row, order = left to right). Optional 'frameIndices': when a single source file contains frames for more than one logical state (e.g. Sitting_on_Taskbar.png has 2 left-facing frames and 2 right-facing frames), this selects which of the 4 sliced quadrants belong to this state, in order. If omitted, all 4 frames in the file's natural order are used.",
+  "sprites": [
+    { "file": "Idle.png", "state": "idle", "layout": "2x2" },
+    { "file": "Walk_Left.png", "state": "walk_left", "layout": "2x2" },
+    { "file": "Walk_Right.png", "state": "walk_right", "layout": "2x2" },
+    { "file": "Climb_Left_Side.png", "state": "climb_left", "layout": "2x2" },
+    { "file": "Climb_Right_Side.png", "state": "climb_right", "layout": "2x2" },
+    { "file": "Wave_Left.png", "state": "wave_left", "layout": "2x2" },
+    { "file": "Wave_Right.png", "state": "wave_right", "layout": "hstack4" },
+    { "file": "Sitting.png", "state": "sit", "layout": "2x2" },
+    { "file": "Sitting_on_Taskbar.png", "state": "sit_taskbar_left", "layout": "2x2", "frameIndices": [0, 1] },
+    { "file": "Sitting_on_Taskbar.png", "state": "sit_taskbar_right", "layout": "2x2", "frameIndices": [2, 3] },
+    { "file": "Stretch.png", "state": "stretch", "layout": "2x2" },
+    { "file": "Sleep.png", "state": "sleep", "layout": "vstack4" },
+    { "file": "Look_Around.png", "state": "look_around", "layout": "2x2" }
+  ]
+}
